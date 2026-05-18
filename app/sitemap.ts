@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://usman-aslam.vercel.app",
+      url: "https://portfolio-omega-mocha-99.vercel.app",
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,

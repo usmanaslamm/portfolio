@@ -15,7 +15,7 @@ const dmSans = DM_Sans({
   display: "swap",
 });
 
-const siteUrl = "https://usman-aslam.vercel.app";
+const siteUrl = "https://portfolio-omega-mocha-99.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
